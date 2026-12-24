@@ -4,9 +4,9 @@
 
 ---
 
-### WeList &nbsp;<img align="absmiddle" alt="In development" src="https://img.shields.io/badge/status-in%20development-0A8240"/>
+### WeList &nbsp;<img align="absmiddle" alt="Private beta" src="https://img.shields.io/badge/status-private%20beta-0A8240"/>
 
-Shared shopping lists for groups, built with Kotlin Multiplatform and Compose Multiplatform. Create a party, invite people and check off items together. One codebase for Android, iOS, Desktop and Web, in English and German, with light and dark themes. Coming soon.
+Shared shopping lists for groups, built with Kotlin Multiplatform and Compose Multiplatform. Create a party, invite people and check off items together across all your stores, with live updates in the native apps. Personal lists work without an account and stay on your device. One codebase for Android, iOS, Desktop and Web, in English and German, with light and dark themes, plus a Spring Boot backend in Kotlin. Currently in private beta on Android.
 
 ---
 
